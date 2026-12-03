@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ibn Acham | ابن الشام - Menu</title>
+    <meta name="description" content="Ibn Al Sham Restaurant - Authentic Levantine cuisine. From the Levant, to your table.">
+    <meta name="theme-color" content="#6B1527">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="logo.png" alt="Ibn Al Sham Logo" class="logo-img">
+            </div>
+            <div class="loader-text">ابن الشام</div>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <div class="logo-shield">
+                    <img src="logo.png" alt="Ibn Al Sham Logo" class="logo-img">
+                </div>
+                <div class="logo-ornament left"></div>
+                <div class="logo-ornament right"></div>
+            </div>
+            <h1 class="hero-title-ar">ابن الشام</h1>
+            <p class="hero-subtitle">RESTAURANT</p>
+            <div class="hero-divider">
+                <span class="divider-line"></span>
+                <span class="divider-diamond">◆</span>
+                <span class="divider-line"></span>
+            </div>
+            <p class="hero-tagline">من بلاد الشام، إلى مائدتكم</p>
+            <p class="hero-tagline-en">Du Levant, jusqu’à votre table</p>
+            <button id="explore-btn" class="explore-btn" aria-label="Explore Menu">
+                <span>Menu</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sticky Category Navigation -->
+    <nav id="category-nav" class="category-nav">
+        <div class="nav-container">
+            <div class="nav-brand" id="nav-brand">
+                <div class="nav-logo">
+                    <img src="logo.png" alt="Ibn Al Sham Logo" class="logo-img">
+                </div>
+                <span class="nav-name">Ibn Acham</span>
+            </div>
+            <div id="category-tabs" class="category-tabs">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Menu Content -->
+    <main id="menu-content" class="menu-content">
+        <div class="menu-container">
+            <!-- Dynamically populated sections -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-pattern"></div>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-shield small">
+                    <img src="logo.png" alt="Ibn Al Sham Logo" class="logo-img">
+                </div>
+                <p class="footer-name-ar">ابن الشام</p>
+                <p class="footer-name">RESTAURANT</p>
+            </div>
+            <div class="footer-divider">
+                <span class="divider-line"></span>
+                <span class="divider-diamond">◆</span>
+                <span class="divider-line"></span>
+            </div>
+            <p class="footer-tagline">شاورما ابن الشام - نكهة الشام الأصيلة، من القلب إلى مائدتكم</p>
+            <p class="footer-tagline-en">The authentic taste of Damascus, from our heart to your table</p>
+            <div class="footer-meta">
+                <p>📍 En Face Grilladrie Akhawain ,Temara, Maroc</p>
+                <p>مقابل شواية الأخوين، تمارة، المغرب 📍</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <div id="image-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+            <img id="modal-img" src="" alt="Dish" loading="lazy">
+            <h3 id="modal-title" class="item-name"></h3>
+            <p id="modal-title-ar" class="item-name-ar"></p>
+            <p id="modal-price" class="item-price-modal"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

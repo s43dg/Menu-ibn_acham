@@ -1,0 +1,944 @@
+{
+  "restaurant": {
+    "name": "Ibn Al Sham",
+    "nameAr": "ابن الشام",
+    "tagline": "RESTAURANT",
+    "description": "من بلاد الشام، إلى مائدتكم",
+    "descriptionEn": "From the Levant, to your table",
+    "about": "شاورما ابن الشام - نكهة الشام الأصيلة، من القلب إلى مائدتكم"
+  },
+  "categories": [
+    {
+      "id": "entrees-froides",
+      "name": "Entrées Froides",
+      "nameAr": "المقبلات الباردة",
+      "icon": "❄️",
+      "items": [
+        {
+          "id": "warak-inab",
+          "name": "Warak Inab (5 pièces)",
+          "nameAr": "ورق عنب (5 قطع)",
+          "description": "Warak Inab",
+          "price": 25,
+          "image": "./images/waraq.jpg",
+          "rating": 4.0
+        },
+        {
+          "id": "hommos-tahina",
+          "name": "Hommos Tahina",
+          "nameAr": "حمص بالطحينة",
+          "description": "Hommos Tahina",
+          "price": 25,
+          "image": "./images/hummus.jpg",
+          "rating": 3.5
+        },
+        {
+          "id": "baba-ghanouj",
+          "name": "Baba Ghanouj",
+          "nameAr": "بابا غنوج",
+          "description": "Baba Ghanouj",
+          "price": 25,
+          "image": "./images/baba-ghan.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "mixte-mtabal",
+          "name": "Mixte Mtabal (Aubergine + Betterave)",
+          "nameAr": "مكس متبل (باذنجان+شمندر)",
+          "description": "Mixte Mtabal",
+          "price": 25,
+          "image": "./images/Mixte-mtabal.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "mtabal-aubergine",
+          "name": "Mtabal D'aubergine",
+          "nameAr": "متبل باذنجان",
+          "description": "Mtabal D'aubergine",
+          "price": 25,
+          "image": "./images/mtabal-auber.jpg",
+          "rating": 4.0
+        },
+        {
+          "id": "mtabal-betteraves",
+          "name": "Mtabal De Betteraves",
+          "nameAr": "متبل شمندر",
+          "description": "Mtabal De Betteraves",
+          "price": 25,
+          "image": "./images/mtabal-barbaa.jpg",
+          "rating": 4.0
+        }
+      ]
+    },
+    {
+      "id": "entrees-chaudes",
+      "name": "Entrées Chaudes",
+      "nameAr": "المقبلات الساخنة",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": "falafel",
+          "name": "Falafel (5 Pièces)",
+          "nameAr": "فلافل (5 قطع)",
+          "description": "Falafel",
+          "price": 22,
+          "image": "./images/falafel.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "sandwich-falafel",
+          "name": "Sandwich Falafel",
+          "nameAr": "سندويش فلافل",
+          "description": "Sandwich Falafel",
+          "price": 19,
+          "image": "./images/sand-falafel.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "kebbeh",
+          "name": "Kebbeh (3 Pièces)",
+          "nameAr": "كبة (3 قطع)",
+          "description": "Kebbeh",
+          "price": 29,
+          "image": "./images/kebah.png",
+          "rating": 5.0
+        },
+        {
+          "id": "roule-fromage",
+          "name": "Roule Fromage (4 Pièces)",
+          "nameAr": "رول جبنة (4 قطع)",
+          "description": "Roule Fromage",
+          "price": 25,
+          "image": "./images/roules.jpg",
+          "rating": 4.0
+        },
+        {
+          "id": "sambousek-fromage",
+          "name": "Sambousek Fromage (4 Pièces)",
+          "nameAr": "سمبوسك جبنة (4 قطع)",
+          "description": "Sambousek Fromage",
+          "price": 29,
+          "image": "./images/sambousek-fromage.jpeg",
+          "rating": 4.5
+        },
+        {
+          "id": "mixte-orientale",
+          "name": "Mixte Orientale",
+          "nameAr": "ميكس شرقي",
+          "description": "Mixte Orientale",
+          "price": 35,
+          "image": "./images/mix-charqi.jpg",
+          "rating": 5.0
+        }
+      ]
+    },
+    {
+      "id": "plats-variees-entree",
+      "name": "Plats Variées D'entrée",
+      "nameAr": "طبق مشكل مقبلات",
+      "icon": "🍽️",
+      "items": [
+        {
+          "id": "plat-1-personne",
+          "name": "1 Personne",
+          "nameAr": "لشخص واحد",
+          "description": "1 Personne",
+          "price": 79,
+          "image": "./images/1-pr-mo9abilat.png",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-2-personnes",
+          "name": "2 Personnes",
+          "nameAr": "لشخصين",
+          "description": "2 Personnes",
+          "price": 99,
+          "image": "./images/2-pr-mo9abilat.png",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-3-personnes",
+          "name": "3 Personnes",
+          "nameAr": "لثلاثة أشخاص",
+          "description": "3 Personnes",
+          "price": 129,
+          "image": "./images/2-pr-mo9abilat.png",
+          "rating": 5.0
+        }
+      ]
+    },
+    {
+      "id": "salades-orientales",
+      "name": "Salades Orientales",
+      "nameAr": "سلطات شرقية",
+      "icon": "🥗",
+      "items": [
+        {
+          "id": "salade-chamia",
+          "name": "Salade Chamia",
+          "nameAr": "سلطة شامية",
+          "description": "Salade Chamia",
+          "price": 22,
+          "image": "./images/chamiaa.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "fattouche",
+          "name": "Fattouche",
+          "nameAr": "فتوش",
+          "description": "Fattouche",
+          "price": 25,
+          "image": "./images/fatouch.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "tabbouleh",
+          "name": "Tabbouleh",
+          "nameAr": "تبولة",
+          "description": "Tabbouleh",
+          "price": 25,
+          "image": "./images/taboula.jpg",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
+      "id": "les-repas",
+      "name": "Les Repas",
+      "nameAr": "الوجبات",
+      "icon": "🍛",
+      "items": [
+        {
+          "id": "chawarma-arabi-poulet",
+          "name": "Chawarma Arabi Poulet",
+          "nameAr": "شاورما عربي دجاج",
+          "description": "Chawarma Arabi Poulet",
+          "price": 49,
+          "image": "./images/ARBI-P-2.png",
+          "rating": 5.0
+        },
+        {
+          "id": "chawarma-arabi-poulet-fromage",
+          "name": "Chawarma Arabi Poulet Fromage",
+          "nameAr": "شاورما عربي دجاج بالجبنة",
+          "description": "Chawarma Arabi Poulet Fromage",
+          "price": 52,
+          "image": "./images/ARBI-P-2.png",
+          "rating": 4.5
+        },
+        {
+          "id": "chawarma-arabi-mixte",
+          "name": "Chawarma Arabi Mixte",
+          "nameAr": "شاورما عربي مكس",
+          "description": "Chawarma Arabi Mixte",
+          "price": 59,
+          "image": "./images/ARBI-P-3.png",
+          "rating": 5.0
+        },
+        {
+          "id": "chawarma-arabi-mixte-fromage",
+          "name": "Chawarma Arabi Mixte Fromage",
+          "nameAr": "شاورما عربي مكس بالجبنة",
+          "description": "Chawarma Arabi Mixte Fromage",
+          "price": 62,
+          "image": "./images/ARBI-P-3.png",
+          "rating": 4.5
+        },
+        {
+          "id": "chawarma-arabi-viande",
+          "name": "Chawarma Arabi Viande",
+          "nameAr": "شاورما عربي لحم",
+          "description": "Chawarma Arabi Viande",
+          "price": 65,
+          "image": "./images/ARBI-P-1.png",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-chawarma-poulet",
+          "name": "Plat Chawarma Poulet",
+          "nameAr": "طبق شاورما دجاج",
+          "description": "Plat Chawarma Poulet",
+          "price": 65,
+          "image": "./images/plat-chawerma-djaj.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-chawarma-mixte",
+          "name": "Plat Chawarma Mixte",
+          "nameAr": "طبق شاورما مكس",
+          "description": "Plat Chawarma Mixte",
+          "price": 69,
+          "image": "./images/plat-chawarma-mix.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "plat-chawarma-viande",
+          "name": "Plat Chawarma Viande",
+          "nameAr": "طبق شاورما لحم",
+          "description": "Plat Chawarma Viande",
+          "price": 75,
+          "image": "./images/plat-chawarma-l7m.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-crispy-poulet",
+          "name": "Plat Crispy Poulet",
+          "nameAr": "طبق كريسبي دجاج",
+          "description": "Plat Crispy Poulet",
+          "price": 64,
+          "image": "./images/plat-crispy.jpg",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
+      "id": "les-sandwiches",
+      "name": "Les Sandwiches",
+      "nameAr": "السندويشات",
+      "icon": "🌯",
+      "items": [
+        {
+          "id": "chawarma-poulet",
+          "name": "Chawarma Poulet",
+          "nameAr": "شاورما دجاج",
+          "description": "Chawarma Poulet",
+          "price": 25,
+          "image": "./images/SAND-2.png",
+          "rating": 5.0
+        },
+        {
+          "id": "chawarma-poulet-fromage",
+          "name": "Chawarma Poulet Fromage",
+          "nameAr": "شاورما دجاج بالجبنة",
+          "description": "Chawarma Poulet Fromage",
+          "price": 28,
+          "image": "./images/SAND-2.png",
+          "rating": 4.5
+        },
+        {
+          "id": "chawarma-mixte",
+          "name": "Chawarma Mixte",
+          "nameAr": "شاورما مكس",
+          "description": "Chawarma Mixte",
+          "price": 29,
+          "image": "./images/SAND-3.png",
+          "rating": 4.5
+        },
+        {
+          "id": "chawarma-mixte-fromage",
+          "name": "Chawarma Mixte Fromage",
+          "nameAr": "شاورما مكس بالجبنة",
+          "description": "Chawarma Mixte Fromage",
+          "price": 32,
+          "image": "./images/SAND-3.png",
+          "rating": 4.5
+        },
+        {
+          "id": "chawarma-viande",
+          "name": "Chawarma Viande",
+          "nameAr": "شاورما لحم",
+          "description": "Chawarma Viande",
+          "price": 35,
+          "image": "./images/SAND-1.png",
+          "rating": 5.0
+        },
+        {
+          "id": "super-chawarma-poulet",
+          "name": "Super Chawarma Poulet",
+          "nameAr": "شاورما دجاج سوبر",
+          "description": "Super Chawarma Poulet",
+          "price": 35,
+          "image": "./images/chawarma-poulet.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "super-chawarma-poulet-fromage",
+          "name": "Super Chawarma Poulet Fromage",
+          "nameAr": "شاورما دجاج سوبر بالجبنة",
+          "description": "Super Chawarma Poulet Fromage",
+          "price": 38,
+          "image": "./images/chawarma-poulet.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "super-chawarma-mixte",
+          "name": "Super Chawarma Mixte",
+          "nameAr": "شاورما مكس سوبر",
+          "description": "Super Chawarma Mixte",
+          "price": 45,
+          "image": "./images/chawarma-poulet.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "super-chawarma-mixte-fromage",
+          "name": "Super Chawarma Mixte Fromage",
+          "nameAr": "شاورما مكس سوبر بالجبنة",
+          "description": "Super Chawarma Mixte Fromage",
+          "price": 48,
+          "image": "./images/SAND-3.png",
+          "rating": 4.5
+        },
+        {
+          "id": "super-chawarma-viande",
+          "name": "Super Chawarma Viande",
+          "nameAr": "شاورما لحم سوبر",
+          "description": "Super Chawarma Viande",
+          "price": 49,
+          "image": "./images/SAND-1.png",
+          "rating": 5.0
+        },
+        {
+          "id": "sandwich-crispy-poulet",
+          "name": "Sandwich Crispy Poulet",
+          "nameAr": "سندويش كريسبي دجاج",
+          "description": "Sandwich Crispy Poulet",
+          "price": 29,
+          "image": "./images/sandwich-crispy.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "les-frites",
+          "name": "Les Frites",
+          "nameAr": "الفريت",
+          "description": "Les Frites",
+          "price": 8,
+          "image": "./images/frites.JPG",
+          "rating": 5.0
+        }
+      ]
+    },
+    {
+      "id": "chawarma-kg",
+      "name": "Chawarma Au KG",
+      "nameAr": "شاورما بالكيلوغرام",
+      "icon": "⚖️",
+      "items": [
+        {
+          "id": "demi-kg-chawarma-poulet",
+          "name": "1/2Kg Chawarma Poulet (+ Entrées)",
+          "nameAr": "½ كيلو شاورما دجاج (+المقبلات)",
+          "description": "1/2Kg Chawarma Poulet",
+          "price": 115,
+          "image": "./images/plat-djaj-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "demi-kg-chawarma-mixte",
+          "name": "1/2Kg Chawarma Mixte (+ Entrées)",
+          "nameAr": "½ كيلو شاورما مكس (+المقبلات)",
+          "description": "1/2Kg Chawarma Mixte",
+          "price": 125,
+          "image": "./images/plat-djaj-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "demi-kg-chawarma-viande",
+          "name": "1/2Kg Chawarma Viande (+ Entrées)",
+          "nameAr": "½ كيلو شاورما لحم (+المقبلات)",
+          "description": "1/2Kg Chawarma Viande",
+          "price": 135,
+          "image": "./images/plat-l7m-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "750g-chawarma-poulet",
+          "name": "750g Chawarma Poulet (+ Entrées)",
+          "nameAr": "750 غرام شاورما دجاج (+المقبلات)",
+          "description": "750g Chawarma Poulet",
+          "price": 169,
+          "image": "./images/plat-djaj-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "750g-chawarma-mixte",
+          "name": "750g Chawarma Mixte (+ Entrées)",
+          "nameAr": "750 غرام شاورما مكس (+المقبلات)",
+          "description": "750g Chawarma Mixte",
+          "price": 185,
+          "image": "./images/plat-djaj-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "750g-chawarma-viande",
+          "name": "750g Chawarma Viande (+ Entrées)",
+          "nameAr": "750 غرام شاورما لحم (+المقبلات)",
+          "description": "750g Chawarma Viande",
+          "price": 199,
+          "image": "./images/plat-l7m-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "1kg-chawarma-poulet",
+          "name": "1Kg Chawarma Poulet (+ Entrées)",
+          "nameAr": "كيلو شاورما دجاج (+المقبلات)",
+          "description": "1Kg Chawarma Poulet",
+          "price": 220,
+          "image": "./images/plat-djaj-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "1kg-chawarma-mixte",
+          "name": "1Kg Chawarma Mixte (+ Entrées)",
+          "nameAr": "كيلو شاورما مكس (+المقبلات)",
+          "description": "1Kg Chawarma Mixte",
+          "price": 235,
+          "image": "./images/plat-djaj-kg.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "1kg-chawarma-viande",
+          "name": "1Kg Chawarma Viande (+ Entrées)",
+          "nameAr": "كيلو شاورما لحم (+المقبلات)",
+          "description": "1Kg Chawarma Viande",
+          "price": 249,
+          "image": "./images/plat-l7m-kg.jpg",
+          "rating": 5.0
+        }
+      ]
+    },
+    {
+      "id": "sandwich-grillades",
+      "name": "Sandwich Aux Grillades",
+      "nameAr": "سندويش مشاوي",
+      "icon": "🍢",
+      "items": [
+        {
+          "id": "chiche-taouk",
+          "name": "Chiche Taouk",
+          "nameAr": "شيش طاووق",
+          "description": "Chiche Taouk",
+          "price": 27,
+          "image": "./images/S-MACH-2.png",
+          "rating": 4.5
+        },
+        {
+          "id": "kebab-poulet",
+          "name": "Kebab Poulet",
+          "nameAr": "كباب دجاج",
+          "description": "Kebab Poulet",
+          "price": 27,
+          "image": "./images/S-MACH-4.png",
+          "rating": 5.0
+        },
+        {
+          "id": "kebab-viande",
+          "name": "Kebab Viande",
+          "nameAr": "كباب لحم",
+          "description": "Kebab Viande",
+          "price": 37,
+          "image": "./images/S-MACH-2.png",
+          "rating": 4.5
+        },
+        {
+          "id": "kebab-mixte",
+          "name": "Kebab Mixte",
+          "nameAr": "كباب مكس",
+          "description": "Kebab Mixte",
+          "price": 35,
+          "image": "./images/S-MACH-3.png",
+          "rating": 5.0
+        },
+        {
+          "id": "super-chiche-taouk",
+          "name": "Super Chiche Taouk",
+          "nameAr": "شيش طاووق سوبر",
+          "description": "Super Chiche Taouk",
+          "price": 39,
+          "image": "./images/S-MACH-2.png",
+          "rating": 5.0
+        },
+        {
+          "id": "super-kebab-poulet",
+          "name": "Super Kebab Poulet",
+          "nameAr": "كباب دجاج سوبر",
+          "description": "Super Kebab Poulet",
+          "price": 39,
+          "image": "./images/S-MACH-4.png",
+          "rating": 5.0
+        },
+        {
+          "id": "super-kebab-viande",
+          "name": "Super Kebab Viande",
+          "nameAr": "كباب لحم سوبر",
+          "description": "Super Kebab Viande",
+          "price": 49,
+          "image": "./images/S-MACH-2.png",
+          "rating": 4.5
+        },
+        {
+          "id": "super-kebab-mixte",
+          "name": "Super Kebab Mixte",
+          "nameAr": "كباب مكس سوبر",
+          "description": "Super Kebab Mixte",
+          "price": 47,
+          "image": "./images/S-MACH-3.png",
+          "rating": 5.0
+        },
+        {
+          "id": "fromage-extra",
+          "name": "Fromage",
+          "nameAr": "جبنة",
+          "description": "Fromage",
+          "price": 3,
+          "image": "./images/fromage-extra.jpg",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
+      "id": "plat-machaoui",
+      "name": "Plat Machaoui",
+      "nameAr": "طبق مشاوي",
+      "icon": "🥩",
+      "items": [
+        {
+          "id": "plat-ailes-poulet",
+          "name": "Plat Ailes Poulet",
+          "nameAr": "طبق جوانح دجاج",
+          "description": "Plat Ailes Poulet",
+          "price": 75,
+          "image": "./images/MACH-2.png",
+          "rating": 4.5
+        },
+        {
+          "id": "plat-chiche-taouk",
+          "name": "Plat Chiche Taouk",
+          "nameAr": "طبق شيش طاووق",
+          "description": "Plat Chiche Taouk",
+          "price": 79,
+          "image": "./images/MACH-3.png",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-kebab-poulet",
+          "name": "Plat Kebab Poulet",
+          "nameAr": "طبق كباب دجاج",
+          "description": "Plat Kebab Poulet",
+          "price": 79,
+          "image": "./images/MACH-4.png",
+          "rating": 4.5
+        },
+        {
+          "id": "plat-kebab-viande",
+          "name": "Plat Kebab Viande",
+          "nameAr": "طبق كباب لحم",
+          "description": "Plat Kebab Viande",
+          "price": 89,
+          "image": "./images/MACH-1.png",
+          "rating": 5.0
+        },
+        {
+          "id": "plat-grillades-mixtes",
+          "name": "Plat Grillades Mixtes",
+          "nameAr": "طبق مشاوي مشكل",
+          "description": "Plat Grillades Mixtes",
+          "price": 99,
+          "image": "./images/MACH-5.png",
+          "rating": 5.0
+        }
+      ]
+    },
+    {
+      "id": "cuisine-orientale",
+      "name": "Cuisine Orientale",
+      "nameAr": "اطباق شرقية",
+      "icon": "🥘",
+      "items": [
+        {
+          "id": "kabsa-poulet",
+          "name": "Kabsa Poulet",
+          "nameAr": "كبسة دجاج",
+          "description": "Kabsa Poulet",
+          "price": 79,
+          "image": "./images/kabsa-djaj.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "kabsa-viande",
+          "name": "Kabsa Viande",
+          "nameAr": "كبسة لحم",
+          "description": "Kabsa Viande",
+          "price": 89,
+          "image": "./images/kabsa-l7m.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "riz-kabsa",
+          "name": "Riz Kabsa",
+          "nameAr": "رز كبسة",
+          "description": "Riz Kabsa",
+          "price": 35,
+          "image": "./images/riz-kabsa.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "riz-mandi",
+          "name": "Riz Mandi",
+          "nameAr": "رز مندي",
+          "description": "Riz Mandi",
+          "price": 35,
+          "image": "./images/riz-mandii.jpg",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
+      "id": "les-gateaux",
+      "name": "Les Gâteaux",
+      "nameAr": "الحلويات",
+      "icon": "🍰",
+      "items": [
+        {
+          "id": "knafa-chamia-fromage",
+          "name": "Knafa Chamia Fromage",
+          "nameAr": "كنافة شامية بالجبن",
+          "description": "Knafa Chamia Fromage",
+          "price": 30,
+          "image": "./images/kunafa.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "knafa-chamia-fromage-grand",
+          "name": "Knafa Chamia Fromage (Grand Taille)",
+          "nameAr": "كنافة شامية بالجبن (حجم كبير)",
+          "description": "Knafa Chamia Fromage (Grand Taille)",
+          "price": 40,
+          "image": "./images/kunafa.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "knafa-ibn-acham",
+          "name": "Knafa Ibn Acham",
+          "nameAr": "كنافة ابن الشام",
+          "description": "Knafa Ibn Acham",
+          "price": 40,
+          "image": "./images/kunafa.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "knafa-ibn-acham-grand",
+          "name": "Knafa Ibn Acham (Grand Taille)",
+          "nameAr": "كنافة ابن الشام (حجم كبير)",
+          "description": "Knafa Ibn Acham (Grand Taille)",
+          "price": 50,
+          "image": "./images/kunafa.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "mhalabia-chamia",
+          "name": "Mhalabia Chamia",
+          "nameAr": "مهلبية شامية",
+          "description": "Mhalabia Chamia",
+          "price": 19,
+          "image": "./images/mhalabia.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "baklawa",
+          "name": "Baklawa",
+          "nameAr": "بقلاوة",
+          "description": "Baklawa",
+          "price": 7,
+          "image": "./images/warba.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "warba-kichta",
+          "name": "Warba Kichta",
+          "nameAr": "ورقة بالقشطة",
+          "description": "Warba Kichta",
+          "price": 7,
+          "image": "./images/baklava.jpg",
+          "rating": 4.0
+        },
+        {
+          "id": "assabiee",
+          "name": "Assabiee (3 Pièces)",
+          "nameAr": "اصابع (3 قطع)",
+          "description": "Assabiee (3 Pièces)",
+          "price": 10,
+          "image": "./images/fingers.jpg",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
+      "id": "les-jus",
+      "name": "Les Jus",
+      "nameAr": "العصائر",
+      "icon": "🍹",
+      "items": [
+        {
+          "id": "jus-orange",
+          "name": "Jus D'orange",
+          "nameAr": "عصير برتقال",
+          "description": "Jus D'orange",
+          "price": 15,
+          "image": "./images/orange.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "jus-fraise",
+          "name": "Jus de Fraise",
+          "nameAr": "عصير فراولة",
+          "description": "Jus de Fraise",
+          "price": 19,
+          "image": "./images/friz.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "jus-banane",
+          "name": "Jus de Banane",
+          "nameAr": "عصير موز",
+          "description": "Jus de Banane",
+          "price": 19,
+          "image": "./images/banane.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "jus-pomme",
+          "name": "Jus de Pomme",
+          "nameAr": "عصير تفاح",
+          "description": "Jus de Pomme",
+          "price": 19,
+          "image": "./images/tfa7.jpg",
+          "rating": 4.0
+        },
+        {
+          "id": "jus-citron",
+          "name": "Jus de Citron",
+          "nameAr": "عصير حامض",
+          "description": "Jus de Citron",
+          "price": 19,
+          "image": "./images/skinjbir.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "jus-carotte-orange",
+          "name": "Jus de Carotte a l'Orange",
+          "nameAr": "عصير جزر بالبرتقال",
+          "description": "Jus de Carotte a l'Orange",
+          "price": 22,
+          "image": "./images/khizo.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "jus-avocat",
+          "name": "Jus d'Avocat",
+          "nameAr": "عصير افوكا",
+          "description": "Jus d'Avocat",
+          "price": 22,
+          "image": "./images/lavoka.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "jus-ananas",
+          "name": "Jus d'Ananas",
+          "nameAr": "عصير أناناس",
+          "description": "Jus d'Ananas",
+          "price": 22,
+          "image": "./images/7amed.jpg",
+          "rating": 4.0
+        },
+        {
+          "id": "jus-mangue",
+          "name": "Jus de Mangue",
+          "nameAr": "عصير مانجو",
+          "description": "Jus de Mangue",
+          "price": 22,
+          "image": "./images/na3na3.jpg",
+          "rating": 4.5
+        },
+        {
+          "id": "jus-citron-menthe",
+          "name": "Jus Citron à la Menthe",
+          "nameAr": "عصير حامض بالنعناع",
+          "description": "Jus Citron à la Menthe",
+          "price": 22,
+          "image": "./images/na3na3.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "jus-citron-gingembre",
+          "name": "Jus de Citron au Gingembre",
+          "nameAr": "عصير حامض بالزنجبيل",
+          "description": "Jus de Citron au Gingembre",
+          "price": 22,
+          "image": "./images/skinjbir.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "panache-lait",
+          "name": "Panaché au Lait",
+          "nameAr": "باناشي بالحليب",
+          "description": "Panaché au Lait",
+          "price": 22,
+          "image": "./images/panache-1.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "panache-orange",
+          "name": "Panaché à l'Orange",
+          "nameAr": "باناشي بالبرتقال",
+          "description": "Panaché à l'Orange",
+          "price": 22,
+          "image": "./images/panache-2.jpg",
+          "rating": 4.5
+        }
+      ]
+    },
+    {
+      "id": "les-boissons",
+      "name": "Les Boissons",
+      "nameAr": "المشروبات",
+      "icon": "🥤",
+      "items": [
+        {
+          "id": "boissons-gazeuses-25cl",
+          "name": "Boissons Gazeuses 25cl",
+          "nameAr": "مشروبات غازيه صغيرة",
+          "description": "Boissons Gazeuses 25cl",
+          "price": 9,
+          "image": "./images/cola.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "boissons-gazeuses-50cl",
+          "name": "Boissons Gazeuses 50cl",
+          "nameAr": "مشروبات غازية كبيرة",
+          "description": "Boissons Gazeuses 50cl",
+          "price": 12,
+          "image": "./images/ccola.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "eau-minerale",
+          "name": "Eau Minérale",
+          "nameAr": "ماء معدني",
+          "description": "Eau Minérale",
+          "price": 8,
+          "image": "./images/water.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "oulmes",
+          "name": "Oulmès",
+          "nameAr": "أولماس",
+          "description": "Oulmès",
+          "price": 8,
+          "image": "./images/oulmes.jpg",
+          "rating": 5.0
+        },
+        {
+          "id": "verre-the-chami",
+          "name": "Verre Thé Chami",
+          "nameAr": "كأس شاي شامي",
+          "description": "Verre Thé Chami",
+          "price": 5,
+          "image": "./images/tea.jpg",
+          "rating": 5.0
+        }
+      ]
+    }
+  ]
+}
